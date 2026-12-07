@@ -84,23 +84,23 @@ bash run_all.sh
 Графики построены скриптом `plot.py` на основе собранных метрик производительности:
 
 #### Время выполнения
-![Время выполнения](lab6\report\plots\time.png)
+![Время выполнения](lab6/report/plots/time.png)
 
 #### Ускорение (Speedup)
 Общий график ускорения и детальные графики по наборам:
-![Ускорение общее](lab6\report\plots\speedup.png)
+![Ускорение общее](lab6/report/plots/speedup.png)
 
 | Набор 1000x500 | Набор 2000x1000 |
 |:---:|:---:|
-| ![Speedup 1000x500](lab6\report\plots\speedup_1000x500.png) | ![Speedup 2000x1000](lab6\report\plots\speedup_2000x1000.png) |
+| ![Speedup 1000x500](lab6/report/plots/speedup_1000x500.png) | ![Speedup 2000x1000](lab6/report/plots/speedup_2000x1000.png) |
 
 #### Параллельная эффективность (Efficiency)
 Общий график параллельной эффективности и детальные графики по наборам:
-![Эффективность общая](lab6\report\plots\efficiency.png)
+![Эффективность общая](lab6/report/plots/efficiency.png)
 
 | Набор 1000x500 | Набор 2000x1000 |
 |:---:|:---:|
-| ![Efficiency 1000x500](lab6\report\plots\efficiency_1000x500.png) | ![Efficiency 2000x1000](lab6\report\plots\efficiency_2000x1000.png) |
+| ![Efficiency 1000x500](lab6/report/plots/efficiency_1000x500.png) | ![Efficiency 2000x1000](lab6/report/plots/efficiency_2000x1000.png) |
 
 ---
 
